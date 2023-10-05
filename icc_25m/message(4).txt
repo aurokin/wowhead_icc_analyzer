@@ -1,0 +1,352 @@
+[
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50677/winding-sheet\">Winding Sheet</a></div>",
+        "iLvl": "277",
+        "slot": "Back",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36627/rotface\" style=\"white-space: nowrap;\">Rotface</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-6\">Cloak</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50629/robe-of-the-waking-nightmare\">Robe of the Waking Nightmare</a></div>",
+        "iLvl": "277",
+        "slot": "Chest",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36789/valithria-dreamwalker\" style=\"white-space: nowrap;\">Valithria Dreamwalker</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50717/sanguine-silk-robes\">Sanguine Silk Robes</a></div>",
+        "iLvl": "277",
+        "slot": "Chest",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37970/prince-valanar\" style=\"white-space: nowrap;\">Prince Valanar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50640/broken-ram-skull-helm\">Broken Ram Skull Helm</a></div>",
+        "iLvl": "277",
+        "slot": "Head",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36855/lady-deathwhisper\" style=\"white-space: nowrap;\">Lady Deathwhisper</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50690/fleshrending-gauntlets\">Fleshrending Gauntlets</a></div>",
+        "iLvl": "277",
+        "slot": "Hands",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50729/icecrown-glacial-wall\">Icecrown Glacial Wall</a></div>",
+        "iLvl": "277",
+        "slot": "Shield",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37955/blood-queen-lanathel\" style=\"white-space: nowrap;\">Blood-Queen Lana'thel</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.6\">Shield</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50686/death-surgeons-sleeves\">Death Surgeon's Sleeves</a></div>",
+        "iLvl": "277",
+        "slot": "Wrist",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36627/rotface\" style=\"white-space: nowrap;\">Rotface</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50668/greatcloak-of-the-turned-champion\">Greatcloak of the Turned Champion</a></div>",
+        "iLvl": "277",
+        "slot": "Back",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37813/deathbringer-saurfang\" style=\"white-space: nowrap;\">Deathbringer Saurfang</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-6\">Cloak</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50636/memory-of-malygos\">Memory of Malygos</a></div>",
+        "iLvl": "277",
+        "slot": "Finger",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36853/sindragosa\" style=\"white-space: nowrap;\">Sindragosa</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50702/lingering-illness\">Lingering Illness</a></div>",
+        "iLvl": "277",
+        "slot": "Waist",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50610/marrowgars-frigid-eye\">Marrowgar's Frigid Eye</a></div>",
+        "iLvl": "277",
+        "slot": "Finger",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36612/lord-marrowgar\" style=\"white-space: nowrap;\">Lord Marrowgar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50688/nerubar-stalkers-cord\">Nerub'ar Stalker's Cord</a></div>",
+        "iLvl": "277",
+        "slot": "Waist",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50608/frozen-bonespike\">Frozen Bonespike</a></div>",
+        "iLvl": "277",
+        "slot": "Main Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36612/lord-marrowgar\" style=\"white-space: nowrap;\">Lord Marrowgar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.15\">Dagger</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50736/heavens-fall-kryss-of-a-thousand-lies\">Heaven's Fall, Kryss of a Thousand Lies</a></div>",
+        "iLvl": "284",
+        "slot": "One-Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36597/the-lich-king\" style=\"white-space: nowrap;\">The Lich King</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.15\">Dagger</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50631/nightmare-ender\">Nightmare Ender</a></div>",
+        "iLvl": "277",
+        "slot": "Ranged",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36789/valithria-dreamwalker\" style=\"white-space: nowrap;\">Valithria Dreamwalker</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.19\">Wand</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50727/bloodfall\">Bloodfall</a></div>",
+        "iLvl": "277",
+        "slot": "Two-Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37955/blood-queen-lanathel\" style=\"white-space: nowrap;\">Blood-Queen Lana'thel</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.6\">Polearm</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50621/lungbreaker\">Lungbreaker</a></div>",
+        "iLvl": "277",
+        "slot": "One-Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36789/valithria-dreamwalker\" style=\"white-space: nowrap;\">Valithria Dreamwalker</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.15\">Dagger</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50710/keleseths-seducer\">Keleseth's Seducer</a></div>",
+        "iLvl": "277",
+        "slot": "Off Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37970/prince-valanar\" style=\"white-space: nowrap;\">Prince Valanar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.13\">Fist Weapon</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50603/cryptmaker\">Cryptmaker</a></div>",
+        "iLvl": "277",
+        "slot": "Two-Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37970/prince-valanar\" style=\"white-space: nowrap;\">Prince Valanar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.5\">Two-Handed Mace</a>"
+    },
+    {
+        "name": "<div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50226/festerguts-acidic-blood\">Festergut's Acidic Blood</a></div>",
+        "iLvl": "",
+        "slot": "",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=12\">Quest</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50645/leggings-of-northern-lights\">Leggings of Northern Lights</a></div>",
+        "iLvl": "277",
+        "slot": "Legs",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36855/lady-deathwhisper\" style=\"white-space: nowrap;\">Lady Deathwhisper</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50609/bone-sentinels-amulet\">Bone Sentinel's Amulet</a></div>",
+        "iLvl": "277",
+        "slot": "Neck",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36612/lord-marrowgar\" style=\"white-space: nowrap;\">Lord Marrowgar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-3\">Amulet</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50711/treads-of-the-wasteland\">Treads of the Wasteland</a></div>",
+        "iLvl": "277",
+        "slot": "Feet",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37970/prince-valanar\" style=\"white-space: nowrap;\">Prince Valanar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50693/might-of-blight\">Might of Blight</a></div>",
+        "iLvl": "277",
+        "slot": "Finger",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50624/scourge-reavers-legplates\">Scourge Reaver's Legplates</a></div>",
+        "iLvl": "277",
+        "slot": "Legs",
+        "source": "Zone Drop<div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50622/deviums-eternally-cold-ring\">Devium's Eternally Cold Ring</a></div>",
+        "iLvl": "277",
+        "slot": "Finger",
+        "source": "Zone Drop<div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div><a class=\"q1 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33568/borean-leather\">Borean Leather</a></div>",
+        "iLvl": "70",
+        "slot": "",
+        "source": "Crafted, Drop, Vendor, Skinned",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=7.6\">Leather</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50718/royal-crimson-cloak\">Royal Crimson Cloak</a></div>",
+        "iLvl": "277",
+        "slot": "Back",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37970/prince-valanar\" style=\"white-space: nowrap;\">Prince Valanar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-6\">Cloak</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50714/valanars-other-signet-ring\">Valanar's Other Signet Ring</a></div>",
+        "iLvl": "277",
+        "slot": "Finger",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37970/prince-valanar\" style=\"white-space: nowrap;\">Prince Valanar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51315/sealed-chest\">Sealed Chest</a></div>",
+        "iLvl": "1",
+        "slot": "",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36597/the-lich-king\" style=\"white-space: nowrap;\">The Lich King</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=12\">Quest</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50703/unclean-surgical-gloves\">Unclean Surgical Gloves</a></div>",
+        "iLvl": "277",
+        "slot": "Hands",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50452/wodins-lucky-necklace\">Wodin's Lucky Necklace</a></div>",
+        "iLvl": "264",
+        "slot": "Neck",
+        "source": "Zone Drop<div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-3\">Amulet</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50682/bile-encrusted-medallion\">Bile-Encrusted Medallion</a></div>",
+        "iLvl": "277",
+        "slot": "Neck",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36627/rotface\" style=\"white-space: nowrap;\">Rotface</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-3\">Amulet</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50738/mithrios-bronzebeards-legacy\">Mithrios, Bronzebeard's Legacy</a></div>",
+        "iLvl": "284",
+        "slot": "One-Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36597/the-lich-king\" style=\"white-space: nowrap;\">The Lich King</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.4\">One-Handed Mace</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50728/lanathels-chain-of-flagellation\">Lana'thel's Chain of Flagellation</a></div>",
+        "iLvl": "277",
+        "slot": "Neck",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37955/blood-queen-lanathel\" style=\"white-space: nowrap;\">Blood-Queen Lana'thel</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-3\">Amulet</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50708/last-word\">Last Word</a></div>",
+        "iLvl": "277",
+        "slot": "One-Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36678/professor-putricide\" style=\"white-space: nowrap;\">Professor Putricide</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.4\">One-Handed Mace</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50722/sanlayn-ritualist-gloves\">San'layn Ritualist Gloves</a></div>",
+        "iLvl": "277",
+        "slot": "Hands",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37970/prince-valanar\" style=\"white-space: nowrap;\">Prince Valanar</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50619/anubar-stalkers-gloves\">Anub'ar Stalker's Gloves</a></div>",
+        "iLvl": "277",
+        "slot": "Hands",
+        "source": "Zone Drop<div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50638/zods-repeating-longbow\">Zod's Repeating Longbow</a></div>",
+        "iLvl": "277",
+        "slot": "Ranged",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36855/lady-deathwhisper\" style=\"white-space: nowrap;\">Lady Deathwhisper</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.2\">Bow</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50725/dying-light\">Dying Light</a></div>",
+        "iLvl": "277",
+        "slot": "Two-Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37955/blood-queen-lanathel\" style=\"white-space: nowrap;\">Blood-Queen Lana'thel</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.10\">Staff</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50700/holidays-grace\">Holiday's Grace</a></div>",
+        "iLvl": "277",
+        "slot": "Neck",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-3\">Amulet</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50698/horrific-flesh-epaulets\">Horrific Flesh Epaulets</a></div>",
+        "iLvl": "277",
+        "slot": "Shoulder",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50705/professors-bloodied-smock\">Professor's Bloodied Smock</a></div>",
+        "iLvl": "277",
+        "slot": "Waist",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36678/professor-putricide\" style=\"white-space: nowrap;\">Professor Putricide</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50680/rot-resistant-breastplate\">Rot-Resistant Breastplate</a></div>",
+        "iLvl": "277",
+        "slot": "Chest",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36627/rotface\" style=\"white-space: nowrap;\">Rotface</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50231/rotfaces-acidic-blood\">Rotface's Acidic Blood</a></div>",
+        "iLvl": "",
+        "slot": "",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36627/rotface\" style=\"white-space: nowrap;\">Rotface</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=12\">Quest</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50650/fallen-lords-handguards\">Fallen Lord's Handguards</a></div>",
+        "iLvl": "277",
+        "slot": "Hands",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36855/lady-deathwhisper\" style=\"white-space: nowrap;\">Lady Deathwhisper</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50630/bracers-of-eternal-dreaming\">Bracers of Eternal Dreaming</a></div>",
+        "iLvl": "277",
+        "slot": "Wrist",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36789/valithria-dreamwalker\" style=\"white-space: nowrap;\">Valithria Dreamwalker</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50726/bauble-of-true-blood\">Bauble of True Blood</a></div>",
+        "iLvl": "277",
+        "slot": "Trinket",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37955/blood-queen-lanathel\" style=\"white-space: nowrap;\">Blood-Queen Lana'thel</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-4\">Trinket</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50704/rigormortis\">Rigormortis</a></div>",
+        "iLvl": "277",
+        "slot": "Main Hand",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36678/professor-putricide\" style=\"white-space: nowrap;\">Professor Putricide</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.7\">One-Handed Sword</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=50625/grinning-skull-greatboots\">Grinning Skull Greatboots</a></div>",
+        "iLvl": "277",
+        "slot": "Feet",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36789/valithria-dreamwalker\" style=\"white-space: nowrap;\">Valithria Dreamwalker</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    }
+]

@@ -1,0 +1,352 @@
+[
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51870/chestguard-of-the-failed-experiment\">Chestguard of the Failed Experiment</a></div>",
+        "iLvl": "264",
+        "slot": "Chest",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36627/rotface\" style=\"white-space: nowrap;\">Rotface</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51878/rotfaces-rupturing-ring\">Rotface's Rupturing Ring</a></div>",
+        "iLvl": "264",
+        "slot": "Finger",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36627/rotface\" style=\"white-space: nowrap;\">Rotface</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div><a class=\"q1 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33443/sour-goat-cheese\">Sour Goat Cheese</a></div>",
+        "iLvl": "75",
+        "slot": "",
+        "source": "Drop, Vendor",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=0.5\">Food &amp; Drink</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33631/frosted-claw\">Frosted Claw</a></div>",
+        "iLvl": "1",
+        "slot": "",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=15.0\">Junk</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36393/revenant-epaulets\">Revenant Epaulets</a></div>",
+        "iLvl": "178",
+        "slot": "Shoulder",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51825/sister-svalnas-spangenhelm\">Sister Svalna's Spangenhelm</a></div>",
+        "iLvl": "264",
+        "slot": "Head",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36789/valithria-dreamwalker\" style=\"white-space: nowrap;\">Valithria Dreamwalker</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51885/wrists-of-septic-shock\">Wrists of Septic Shock</a></div>",
+        "iLvl": "264",
+        "slot": "Wrist",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33424/cracked-iron-staff\">Cracked Iron Staff</a></div>",
+        "iLvl": "125",
+        "slot": "Two-Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.10\">Staff</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36057/vizier-mantle\">Vizier Mantle</a></div>",
+        "iLvl": "178",
+        "slot": "Shoulder",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36391/revenant-helmet\">Revenant Helmet</a></div>",
+        "iLvl": "178",
+        "slot": "Head",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36430/puzzle-ring\">Puzzle Ring</a></div>",
+        "iLvl": "182",
+        "slot": "Finger",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33384/frozen-pants\">Frozen Pants</a></div>",
+        "iLvl": "132",
+        "slot": "Legs",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33425/ice-pitted-blade\">Ice-Pitted Blade</a></div>",
+        "iLvl": "125",
+        "slot": "Main Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.7\">One-Handed Sword</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33429/ice-cleaver\">Ice Cleaver</a></div>",
+        "iLvl": "125",
+        "slot": "Two-Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.1\">Two-Handed Axe</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36052/vizier-slippers\">Vizier Slippers</a></div>",
+        "iLvl": "178",
+        "slot": "Feet",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36064/coldwraith-pants\">Coldwraith Pants</a></div>",
+        "iLvl": "182",
+        "slot": "Legs",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36066/coldwraith-bindings\">Coldwraith Bindings</a></div>",
+        "iLvl": "182",
+        "slot": "Wrist",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36169/webspinner-shoulderguards\">Webspinner Shoulderguards</a></div>",
+        "iLvl": "178",
+        "slot": "Shoulder",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36171/geist-belt\">Geist Belt</a></div>",
+        "iLvl": "182",
+        "slot": "Waist",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36283/spectral-waistband\">Spectral Waistband</a></div>",
+        "iLvl": "182",
+        "slot": "Waist",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36284/spectral-greaves\">Spectral Greaves</a></div>",
+        "iLvl": "182",
+        "slot": "Feet",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36682/seduced-blade\">Seduced Blade</a></div>",
+        "iLvl": "182",
+        "slot": "Main Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.15\">Dagger</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51886/festerguts-gaseous-gloves\">Festergut's Gaseous Gloves</a></div>",
+        "iLvl": "264",
+        "slot": "Hands",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36626/festergut\" style=\"white-space: nowrap;\">Festergut</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33380/frozen-belt\">Frozen Belt</a></div>",
+        "iLvl": "132",
+        "slot": "Waist",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33385/frozen-shoulderpads\">Frozen Shoulderpads</a></div>",
+        "iLvl": "132",
+        "slot": "Shoulder",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33399/frigid-mail-boots\">Frigid Mail Boots</a></div>",
+        "iLvl": "132",
+        "slot": "Feet",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33433/frigid-mail-circlet\">Frigid Mail Circlet</a></div>",
+        "iLvl": "132",
+        "slot": "Head",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36286/spectral-gauntlets\">Spectral Gauntlets</a></div>",
+        "iLvl": "182",
+        "slot": "Hands",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36395/necropolis-girdle\">Necropolis Girdle</a></div>",
+        "iLvl": "182",
+        "slot": "Waist",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36443/platinum-medallion\">Platinum Medallion</a></div>",
+        "iLvl": "178",
+        "slot": "Neck",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-3\">Amulet</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36500/gargoyles-mace\">Gargoyle's Mace</a></div>",
+        "iLvl": "182",
+        "slot": "One-Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.4\">One-Handed Mace</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36555/minion-staff\">Minion Staff</a></div>",
+        "iLvl": "178",
+        "slot": "Two-Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.10\">Staff</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36709/crystal-woodstaff\">Crystal Woodstaff</a></div>",
+        "iLvl": "178",
+        "slot": "Two-Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.10\">Staff</a>"
+    },
+    {
+        "name": "<div><a class=\"q1 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=37097/scroll-of-spirit-vii\">Scroll of Spirit VII</a></div>",
+        "iLvl": "80",
+        "slot": "",
+        "source": "Crafted, Drop, Vendor",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=0.4\">Scroll</a>"
+    },
+    {
+        "name": "<div><a class=\"q3 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=37761/shimmerthread-girdle\">Shimmerthread Girdle</a></div>",
+        "iLvl": "174",
+        "slot": "Waist",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.1\">Cloth Armor</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51861/chestplate-of-septic-stitches\">Chestplate of Septic Stitches</a></div>",
+        "iLvl": "264",
+        "slot": "Chest",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=36678/professor-putricide\" style=\"white-space: nowrap;\">Professor Putricide</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33383/frozen-gloves\">Frozen Gloves</a></div>",
+        "iLvl": "132",
+        "slot": "Hands",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33403/frigid-mail-shoulderpads\">Frigid Mail Shoulderpads</a></div>",
+        "iLvl": "132",
+        "slot": "Shoulder",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33423/rime-covered-mace\">Rime-Covered Mace</a></div>",
+        "iLvl": "125",
+        "slot": "Main Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.4\">One-Handed Mace</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33632/icicle-fang\">Icicle Fang</a></div>",
+        "iLvl": "1",
+        "slot": "",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=15.0\">Junk</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36280/spiderlord-legguards\">Spiderlord Legguards</a></div>",
+        "iLvl": "178",
+        "slot": "Legs",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36288/spectral-legwraps\">Spectral Legwraps</a></div>",
+        "iLvl": "182",
+        "slot": "Legs",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36396/necropolis-sabatons\">Necropolis Sabatons</a></div>",
+        "iLvl": "182",
+        "slot": "Feet",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36429/spur-ring\">Spur Ring</a></div>",
+        "iLvl": "178",
+        "slot": "Finger",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.-2\">Ring</a>"
+    },
+    {
+        "name": "<div><a class=\"q2 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=36695/dogmatic-scepter\">Dogmatic Scepter</a></div>",
+        "iLvl": "178",
+        "slot": "Main Hand",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.4\">One-Handed Mace</a>"
+    },
+    {
+        "name": "<div style=\"position: relative;\"><div class=\"listview-name-info\"><span class=\"q2\">Heroic</span></div><a class=\"q4 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=51897/leggings-of-unrelenting-blood\">Leggings of Unrelenting Blood</a></div>",
+        "iLvl": "264",
+        "slot": "Legs",
+        "source": "<a class=\"q1\" href=\"https://www.wowhead.com/wotlk/npc=37813/deathbringer-saurfang\" style=\"white-space: nowrap;\">Deathbringer Saurfang</a><div class=\"small2\"><a class=\"q1\" href=\"https://www.wowhead.com/wotlk/zone=4812/icecrown-citadel\">Icecrown Citadel</a></div>",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.2\">Leather Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33398/frigid-mail-belt\">Frigid Mail Belt</a></div>",
+        "iLvl": "132",
+        "slot": "Waist",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33402/frigid-mail-pants\">Frigid Mail Pants</a></div>",
+        "iLvl": "132",
+        "slot": "Legs",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.3\">Mail Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33415/frost-worn-plate-chestpiece\">Frost-Worn Plate Chestpiece</a></div>",
+        "iLvl": "132",
+        "slot": "Chest",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=4.4\">Plate Armor</a>"
+    },
+    {
+        "name": "<div><a class=\"q0 listview-cleartext\" href=\"https://www.wowhead.com/wotlk/item=33422/shattered-bow\">Shattered Bow</a></div>",
+        "iLvl": "125",
+        "slot": "Ranged",
+        "source": "Drop",
+        "type": "<div></div><div class=\"clear\"></div><a href=\"/wotlk/items=2.2\">Bow</a>"
+    }
+]
