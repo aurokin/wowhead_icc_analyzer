@@ -1,7 +1,11 @@
 {
-  "name": "wowhead-icc-analyzer",
-  "version": "1.0.0",
-  "main": "index.js",
-  "author": "Hunter Sadler <auro@hsadler.com>",
-  "license": "MIT"
+    "name": "wowhead-icc-analyzer",
+    "version": "1.0.0",
+    "main": "index.js",
+    "author": "Hunter Sadler <auro@hsadler.com>",
+    "license": "MIT",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "type": "module"
 }
